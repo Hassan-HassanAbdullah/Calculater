@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: black; */
+    color: white;
+    font-family: sans-serif;
+    font-size: 30px;
+    font-weight:700;
+}
+
+
+.flex{
+    display: flex;
+    justify-content: center;
+}
+
+.flex-d{
+    flex-direction: column;
+}
+
+.justify-content{
+    justify-content:center;
+}
+
+.align-items{
+    align-items:center;
+}
+
+.gray{
+    background-color: rgb(228, 227, 227);
+    color: black;
+    transition: all 0.4s linear;
+}
+
+.black{
+    background-color: rgb(63, 63, 63);
+    transition: all 0.4s linear;
+}
+
+
+.orange{
+    background-color: orange;
+    transition: all 0.4s linear;
+}
+
+main{
+    width: auto;
+    height: 100vh;
+}
+
+.calculater{
+    padding: 10px 7px;
+    background-color: black;
+    box-shadow: 1px 1px 6px 0px black;
+    border-radius: 10px;
+    overflow: unset;
+    gap: 10px;
+}
+
+.scr{
+    height: 150px;
+    width: 350px;
+    font-size: 50px;
+    font-weight: 400;
+    background-color: rgb(41, 41, 41);
+    border: none;
+    color: white ;
+    border-radius: 10px;
+}
+
+.buttons{
+    height: 400px;
+    width: 350px;
+    padding: 10px;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 20% 20% 20% 20% 20%;
+    gap: 5px;
+}
+
+
+.calcbutton{
+    width: 80%;
+    height: 90%;
+    margin: 8px 10px;
+    border-radius: 50%;
+    border: none;
+}
+
+.gray:hover{
+    background-color: rgb(184, 183, 183);
+}
+
+.black:hover{
+    background-color: rgb(99, 99, 99);
+}
+
+
+.orange:hover{
+    background-color: rgb(219, 144, 7);
+}
+
+.calc_button{
+    width: 90%;
+    height: 85%;
+    margin: 8px 10px;
+    padding-right: 55%;
+    border-radius: 50px;
+    border: none;
+    grid-column: 1/3 ;
+}
+
